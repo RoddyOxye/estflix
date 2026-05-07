@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EstFlix - Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav" id="mainNav"></nav>
+    </header>
+
+    <main>
+      <section class="card" id="featuredSection"></section>
+
+      <section class="card">
+        <div class="row-between">
+          <h2>Filters</h2>
+          <p id="activeProfileLabel" class="muted"></p>
+        </div>
+        <div class="form-row">
+          <label style="flex:1;">Category<select id="categoryFilter"></select></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Popular</h2>
+        <div id="popularGrid" class="grid"></div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">All content</h2>
+        <div id="allGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <script type="module" src="js/pages/homePage.js"></script>
+  </body>
+</html>

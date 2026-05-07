@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EstFlix - Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav" id="mainNav"></nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <h1>Admin - Categories</h1>
+        <form id="createCategoryForm" class="form-row">
+          <input id="categoryName" placeholder="Category name" required />
+          <button class="btn btn-primary" type="submit">Add category</button>
+        </form>
+        <div id="categoryTableContainer" class="table-wrap"></div>
+      </section>
+
+      <section class="card">
+        <h1>Admin - Contents</h1>
+        <form id="contentForm" class="form-grid">
+          <input id="contentId" type="hidden" />
+          <label>Title<input id="contentTitle" required /></label>
+          <label>Description<textarea id="contentDescription" required></textarea></label>
+          <div class="form-row">
+            <label style="flex:1;">Type
+              <select id="contentType">
+                <option value="movie">movie</option>
+                <option value="series">series</option>
+              </select>
+            </label>
+            <label style="flex:1;">Category
+              <select id="contentCategory" required></select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label style="flex:1;">Year<input id="contentYear" type="number" min="1900" max="2100" required /></label>
+            <label style="flex:1;">Rating<input id="contentRating" type="number" min="0" max="5" step="0.1" required /></label>
+          </div>
+          <div class="form-row">
+            <button class="btn btn-primary" type="submit" id="saveContentBtn">Save content</button>
+            <button class="btn" type="button" id="cancelEditBtn">Cancel edit</button>
+          </div>
+        </form>
+        <div id="contentTableContainer" class="table-wrap"></div>
+      </section>
+
+      <p id="adminNotice" class="notice"></p>
+    </main>
+
+    <script type="module" src="js/pages/adminPage.js"></script>
+  </body>
+</html>
