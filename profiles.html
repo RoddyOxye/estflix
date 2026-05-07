@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EstFlix - Profiles</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav">
+        <div class="nav-left"><a class="brand-link" href="home.html">EstFlix</a></div>
+        <div class="nav-center"></div>
+        <div class="nav-right"><button id="logoutBtn" class="btn" type="button">Logout</button></div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <h1>Select profile</h1>
+        <div id="profilesList" class="profile-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>Create profile</h2>
+        <form id="createProfileForm" class="form-grid">
+          <label>Name<input id="profileName" required minlength="2" maxlength="20" /></label>
+          <label>Role
+            <select id="profileRole">
+              <option value="USER">USER</option>
+              <option value="ADMIN">ADMIN</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Create profile</button>
+        </form>
+      </section>
+
+      <p id="profilesNotice" class="notice"></p>
+    </main>
+
+    <script type="module" src="js/pages/profilesPage.js"></script>
+  </body>
+</html>

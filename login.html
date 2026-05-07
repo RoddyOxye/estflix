@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EstFlix - Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>EstFlix</h1>
+      <p class="muted">Frontend-only phase 1 app</p>
+
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <section class="card">
+          <h2>Login</h2>
+          <form id="loginForm" class="form-grid">
+            <label>Email<input type="email" id="loginEmail" required /></label>
+            <label>Password<input type="password" id="loginPassword" required /></label>
+            <label class="inline"><input type="checkbox" id="rememberMe" style="width:auto;" />Remember me</label>
+            <button class="btn btn-primary" type="submit">Login</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <h2>Register</h2>
+          <form id="registerForm" class="form-grid">
+            <label>Email<input type="email" id="registerEmail" required /></label>
+            <label>Password<input type="password" id="registerPassword" required minlength="4" /></label>
+            <button class="btn" type="submit">Register</button>
+          </form>
+        </section>
+      </div>
+
+      <p id="authNotice" class="notice"></p>
+    </main>
+
+    <script type="module" src="js/pages/loginPage.js"></script>
+  </body>
+</html>
